@@ -1,0 +1,108 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: grid;
+    grid-template-columns: 1fr,1fr;
+    grid-template-rows: 1fr,1fr;
+}
+h1{
+    font-size: 90px;
+    text-shadow: 4px 10px 2px grey;
+    margin-left: 100%;
+    animation-duration: 7s;
+    animation-iteration-count:infinite;
+animation-name: moving;
+animation-delay: 0.01s;
+
+}
+.con{
+    height: 150px;
+    width: 600px;
+    background-color: antiquewhite;
+    white-space: nowrap;
+    overflow: hidden;
+    border: 12px double rgb(104, 1, 1);
+    outline: 12px solid black;
+    margin-top: 50px;
+}
+   
+
+ @keyframes moving {
+    from{
+        margin-left: 100%;
+    }
+    to{
+        margin-left: -100%;
+    }
+}
+.abc{
+    height: 400px;
+    width: 15px;
+    background-color: black;
+    margin-top: 100px;
+    margin-left: 300px;
+    display: grid;
+    justify-content: center;
+}
+.add{
+    height: 200px;
+    width: 200px;
+    background-color: rgba(140, 129, 129, 0.953);
+    border: 12px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.sum{
+    height: 160px;
+    width: 30px;
+    background-color: rgb(255, 0, 0);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fan;
+    animation-duration: 0.005s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+
+}
+.dot{
+    height: 10px;
+    width: 10px;
+    background-color: rgb(59, 2, 2);
+    border-radius: 50%;
+}
+.std{
+    height: 60px;
+    width: 200px;
+    background-color: black;
+    margin-top: 200px;
+    border-radius: 80px 80px 0px 0px ;
+
+}
+@keyframes fan {
+    from{
+        rotate: 0deg;
+    }to{
+        rotate: 360deg;
+    }
+}
+.cone{
+    height: 600px;
+    width: 600px;
+    margin-top: 40px;
+    
+    background-color: rgb(218, 252, 180);
+    border: 20px double rgb(20, 135, 47);
+    outline: 20px solid rgb(0, 62, 0);
+}

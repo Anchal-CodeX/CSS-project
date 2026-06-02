@@ -1,0 +1,47 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+.con{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+}
+.home{
+    background-color: rgb(245, 239, 231);
+    height: 800px;
+    width: 2000px;
+    overflow:hidden ;
+    overflow: scroll;
+    border: 40px double burlywood;
+    border-radius: 40px;
+    outline: 30px dashed rgb(218, 187, 13);
+
+}
+h1{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 300px;
+        text-shadow: 10px 10px 0 red;
+    text-align: center;
+
+}
+p{
+    color: blue;
+    font-size: 200px;
+    text-align: center;
+    text-decoration-line:underline;
+    text-decoration-color: brown;
+    text-decoration-style:dashed;
+    text-transform: uppercase;
+    font-variant: small-caps;
+  
+
+    
+
+}

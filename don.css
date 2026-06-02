@@ -1,0 +1,77 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.cone{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr ;
+    gap: 30px;
+
+}
+.con{
+    height: 500px;
+    width: 500px;
+    font-size: 100px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(228, 194, 253);
+    background-image: url("https://www.istockphoto.com/photos/soft-toys");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+}
+.con:hover{
+    transform: scale(1.05);
+    background-color:rgb(190, 130, 250);
+    
+}
+.an{
+    height: 100px;
+    width: 500px;
+    background-color: azure;font-size: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.an:hover{
+    transform:scale(1.06);
+    background-color: rgb(125, 251, 251);
+}
+@media screen and (max-widht:1050px){
+    .cone{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr ;
+        grid-template-rows: 1fr 1fr 1fr ;
+        height: 3000px;
+        width: 1500px;
+    }
+    }
+  @media screen and (max-widht:500px) {
+        .cone{
+            display: grid;
+            grid-template-columns:1fr 1fr ;
+            grid-template-rows: 1fr 1fr;
+            height: 3800px;
+            width: 1000px;
+        }
+    }
+@media screen and (max-widht:300px){
+    .cone{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+        height: 7600px;
+    }
+    
+}

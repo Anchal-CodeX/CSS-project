@@ -1,0 +1,106 @@
+body{
+    background-color: rgb(127, 125, 125); 
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.back{
+    height: 970px;
+    width: 1200px;
+    background-color: bisque;
+    position: absolute;
+    top: 350px;
+    
+}
+.box{
+    height: 300px;
+    width: 300px;
+    background-color: brown;
+    border-radius: 50%;
+    border: double 20px rgb(231, 165, 24);
+    box-shadow: 0px 0px 0px 10px yellow;
+    animation-name: gol;
+   animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    position: relative;
+
+}
+.moe{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+    background-color: rgb(10, 1, 1);
+    position: relative;
+    top: 40px;
+    left: 100px;
+    
+}
+.moe:hover {
+    background-color: blue;
+}
+.mou{
+    height: 15px;
+    width: 200px;
+    background-color: rgb(3, 1, 7);
+    position: relative;
+    left: 130px;
+    top:150px ;
+     animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+    position: relative;
+    animation-name: moo;
+}
+
+@keyframes moo {
+    
+}
+
+@keyframes gol {
+    0%{
+        top: 400px;
+        left: 0px;
+        transform: rotate(0deg) rotate(0deg)  ;
+
+    }
+    22%{
+        top: 400px;
+        left: 800px;
+        transform: rotate(0deg) ;
+        
+    }
+    25%{
+        top: 400px;
+        left: 800px;
+        transform: rotate(90deg) ;
+    }
+    47%{
+        top: 900px;
+        left: 800px;
+         transform: rotate(90deg);
+    }
+    50%{
+        transform: rotate(180deg) ;
+    }
+    72%{
+        transform: rotate(180deg);
+    }
+    75%{
+        top: 900px;
+        left: 0px;
+        transform: rotate(270deg);
+    }
+    97%{
+        transform: rotate(270deg);
+    }
+    100%{
+        top: 400px;
+        left: 0px;
+        transform: rotate(360deg) rotate(0deg);
+    }
+}
+

@@ -1,0 +1,27 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+
+}
+body{
+    background-color: black;
+    display: flex; 
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    
+    
+}
+.con{
+     height: 1000px;
+     width: 1500px;
+     background-color: rgb(249, 187, 107);
+     gap: 50px;
+     display: grid;
+     grid-template-columns: 1fr 1fr 1fr 1fr;
+     grid-template-rows: 1fr fr 1fr ;
+
+}
+.box{
+}
